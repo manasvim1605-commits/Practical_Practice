@@ -15,3 +15,4 @@ c = Child()
 c.show_father()
 c.show_mother()
 c.display()
+#FOLLOWS METHOD RESOLUTION ORDER
